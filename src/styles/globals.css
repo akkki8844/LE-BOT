@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 14% 2%;
+    --foreground: 0 0% 96%;
+    --card: 240 14% 4%;
+    --card-foreground: 0 0% 96%;
+    --popover: 240 14% 4%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 269 75% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 8% 9%;
+    --secondary-foreground: 0 0% 92%;
+    --muted: 240 7% 8%;
+    --muted-foreground: 240 5% 58%;
+    --accent: 269 45% 16%;
+    --accent-foreground: 269 90% 88%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 6% 14%;
+    --input: 240 6% 16%;
+    --ring: 269 75% 55%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+    letter-spacing: -0.012em;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  ::selection {
+    background: rgba(147, 51, 234, 0.35);
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.09);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+}
+
+@layer components {
+  .surface {
+    background: #0a0a0e;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .surface-raised {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0) 42%), #0a0a0e;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .crisp-border {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .violet-focus {
+    @apply outline-none ring-1 ring-violet-500/60;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+  .drag {
+    -webkit-app-region: drag;
+  }
+  .mask-fade-x {
+    mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+  }
+}

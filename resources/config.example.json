@@ -1,0 +1,39 @@
+{
+  "fireworksApiKey": "fw_YOUR_KEY_HERE",
+  "primaryModel": "accounts/fireworks/models/glm-5p3-flash",
+  "fallbackModel": "accounts/fireworks/models/deepseek-v4p1-flash",
+  "useFallbackForReasoning": true,
+  "temperature": 0.1,
+  "tts": {
+    "engine": "edge",
+    "voice": "en-US-AriaNeural",
+    "rate": "+0%",
+    "volume": 1.0
+  },
+  "wake": {
+    "phrase": "LE Bot",
+    "windowSeconds": 3.0,
+    "clapEnabled": true,
+    "sensitivity": 0.55,
+    "minClapGapMs": 150,
+    "maxClapGapMs": 600,
+    "directMode": false,
+    "inputDeviceId": null
+  },
+  "hotkey": {
+    "accelerator": "Super+W",
+    "fallbackAccelerator": "Alt+Space"
+  },
+  "glow": {
+    "enabled": true,
+    "intensity": 0.85
+  },
+  "fileAliases": [
+    {
+      "id": "diagram",
+      "alias": "diagram",
+      "path": "C:\\Users\\you\\Pictures\\architecture.png",
+      "description": "System architecture diagram"
+    }
+  ]
+}
