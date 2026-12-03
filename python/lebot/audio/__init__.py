@@ -1,0 +1,1 @@
+"""Local audio pipeline: device discovery, streaming hub, clap/wake detection, VAD."""
